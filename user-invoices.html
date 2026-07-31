@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invoices — Vestigae</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <style>
+    .sidebar-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:999; }
+    @media (max-width:991.98px) { .sidebar-overlay.active { display:block; } }
+  </style>
+</head>
+<body class="dashboard-body">
+
+  <div class="dashboard-wrapper">
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="sidebar-header">
+        <img src="logo.webp?v=2" alt="Vestigae">
+        <h6>Client Portal</h6>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-section">Dashboard</div>
+        <a href="dashboard.html"><i class="fas fa-th-large"></i> Overview</a>
+        <a href="my-cases.html"><i class="fas fa-folder"></i> My Cases</a>
+        <a href="case-history.html"><i class="fas fa-history"></i> Case History</a>
+
+        <div class="nav-section">Communication</div>
+        <a href="messages.html"><i class="fas fa-envelope"></i> Messages</a>
+        <a href="notifications.html"><i class="fas fa-bell"></i> Notifications</a>
+
+        <div class="nav-section">Account</div>
+        <a href="profile-settings.html"><i class="fas fa-user-cog"></i> Profile Settings</a>
+        <a href="user-invoices.html" class="active"><i class="fas fa-file-invoice"></i> Invoices</a>
+        <a href="support.html"><i class="fas fa-headset"></i> Support</a>
+
+        <a href="login.html" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </nav>
+    </aside>
+
+    <!-- ===== MAIN ===== -->
+    <main class="dashboard-main">
+
+      <!-- Topbar -->
+      <div class="dashboard-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button class="sidebar-toggle" id="sidebarToggle" onclick="toggleSidebar()" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+            <i class="fas fa-xmark"></i>
+          </button>
+          <h3><span>Invoices</span></h3>
+        </div>
+        <div class="topbar-right">
+          <a href="404.html" class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge-dot"></span>
+          </a>
+          <div class="admin-avatar">
+            <img src="images/photo-1507003211169-0a1dd7228f2d-d942a3.webp" alt="User">
+            <div class="avatar-info">
+              <h6>Michael Torres</h6>
+              <span>Client</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-table-wrap" data-aos="fade-up">
+        <div class="table-header">
+          <h5>Invoices</h5>
+        </div>
+        <table class="dash-table">
+          <thead>
+            <tr><th>Invoice #</th><th>Case ID</th><th>Amount</th><th>Date</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>INV-2025-0042</td><td>#V-3842</td><td>$3,450.00</td><td>Jul 1, 2025</td><td><span class="status-badge in-progress">Pending</span></td></tr>
+            <tr><td>INV-2025-0038</td><td>#V-3821</td><td>$2,800.00</td><td>Jun 15, 2025</td><td><span class="status-badge closed">Paid</span></td></tr>
+            <tr><td>INV-2025-0031</td><td>#V-3795</td><td>$4,200.00</td><td>May 30, 2025</td><td><span class="status-badge closed">Paid</span></td></tr>
+            <tr><td>INV-2025-0025</td><td>#V-3760</td><td>$1,950.00</td><td>Apr 12, 2025</td><td><span class="status-badge closed">Paid</span></td></tr>
+            <tr><td>INV-2025-0018</td><td>#V-3712</td><td>$5,600.00</td><td>Feb 28, 2025</td><td><span class="status-badge closed">Paid</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>

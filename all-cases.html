@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Cases — Vestigae</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <style>
+    .sidebar-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:999; }
+    @media (max-width:991.98px) { .sidebar-overlay.active { display:block; } }
+  </style>
+</head>
+<body class="dashboard-body">
+
+  <div class="dashboard-wrapper">
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="sidebar-header">
+        <img src="logo.webp?v=2" alt="Vestigae">
+        <h6>Admin Panel</h6>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-section">Main</div>
+        <a href="admin-dashboard.html"><i class="fas fa-th-large"></i> Overview</a>
+        <a href="all-cases.html" class="active"><i class="fas fa-folder-open"></i> All Cases</a>
+        <a href="manage-users.html"><i class="fas fa-users-cog"></i> Manage Users</a>
+        <a href="reports.html"><i class="fas fa-flag"></i> Reports</a>
+
+        <div class="nav-section">Analytics</div>
+        <a href="case-analytics.html"><i class="fas fa-chart-line"></i> Case Analytics</a>
+        <a href="admin-invoices.html"><i class="fas fa-file-invoice"></i> Invoices</a>
+        <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+
+        <a href="admin-login.html" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="dashboard-main">
+
+      <div class="dashboard-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button class="sidebar-toggle" id="sidebarToggle" onclick="toggleSidebar()" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+            <i class="fas fa-xmark"></i>
+          </button>
+          <h3>All <span>Cases</span></h3>
+        </div>
+        <div class="topbar-right">
+          <a href="404.html" class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge-dot"></span>
+          </a>
+          <div class="admin-avatar">
+            <img src="images/photo-1560250097-0b93528c311a-d942a3.webp" alt="Admin">
+            <div class="avatar-info">
+              <h6>James Whitfield</h6>
+              <span>Director</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-table-wrap">
+        <div class="table-header">
+          <h5>All Cases</h5>
+          <div class="d-flex gap-2">
+            <input type="text" class="form-control form-control-sm" style="width:220px;background:#1e1e2a;border-color:#2a2a3d;color:#fff;" placeholder="Search cases...">
+            <select class="form-select form-select-sm" style="width:140px;background:#1e1e2a;border-color:#2a2a3d;color:#fff;">
+              <option>All Status</option>
+              <option>Open</option>
+              <option>In Progress</option>
+              <option>Closed</option>
+              <option>Urgent</option>
+            </select>
+          </div>
+        </div>
+        <table class="dash-table">
+          <thead>
+            <tr><th>Case ID</th><th>Client</th><th>Type</th><th>Assigned To</th><th>Status</th><th>Date Opened</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>#V-3842</td><td>Michael Torres</td><td>Corporate Fraud</td><td>Sarah Chen</td><td><span class="status-badge in-progress">In Progress</span></td><td>2025-07-28</td></tr>
+            <tr><td>#V-3841</td><td>Amanda Foster</td><td>Infidelity</td><td>Daniel Foster</td><td><span class="status-badge closed">Closed</span></td><td>2025-07-15</td></tr>
+            <tr><td>#V-3840</td><td>NexGen Tech</td><td>IP Theft</td><td>Elena Novak</td><td><span class="status-badge open">Open</span></td><td>2025-07-29</td></tr>
+            <tr><td>#V-3839</td><td>Robert Chen</td><td>Due Diligence</td><td>Priya Sharma</td><td><span class="status-badge urgent">Urgent</span></td><td>2025-07-27</td></tr>
+            <tr><td>#V-3838</td><td>Kim & Lee LLP</td><td>Legal Support</td><td>Thomas Asante</td><td><span class="status-badge in-progress">In Progress</span></td><td>2025-07-20</td></tr>
+            <tr><td>#V-3837</td><td>Liam O'Sullivan</td><td>Missing Person</td><td>Elena Novak</td><td><span class="status-badge open">Open</span></td><td>2025-07-30</td></tr>
+            <tr><td>#V-3836</td><td>Bridget Hayes</td><td>Background Check</td><td>Thomas Asante</td><td><span class="status-badge closed">Closed</span></td><td>2025-07-10</td></tr>
+            <tr><td>#V-3835</td><td>David Crowder</td><td>Insurance Fraud</td><td>Priya Sharma</td><td><span class="status-badge urgent">Urgent</span></td><td>2025-07-30</td></tr>
+            <tr><td>#V-3834</td><td>Atlas Corp</td><td>Corporate Espionage</td><td>Sarah Chen</td><td><span class="status-badge in-progress">In Progress</span></td><td>2025-07-22</td></tr>
+            <tr><td>#V-3833</td><td>Naomi Park</td><td>Cyber Stalking</td><td>Daniel Foster</td><td><span class="status-badge open">Open</span></td><td>2025-07-30</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Vestigae Detective Agency</title>
+  <meta name="description" content="Latest investigative insights, case analyses, and industry news from Vestigae's expert team.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=11">
+</head>
+<body>
+
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-ring"></div>
+    <span style="color:var(--gold);font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:500;">Loading</span>
+  </div>
+
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="logo.webp?v=2" alt="Vestigae">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="create-account.html" aria-label="Sign Up" title="Sign Up"><i class="fas fa-user-plus"></i></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-label="Login"><i class="fas fa-user-lock"></i></a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="fas fa-user me-2"></i>Client Login</a></li>
+              <li><a class="dropdown-item" href="admin-login.html"><i class="fas fa-shield-alt me-2"></i>Admin</a></li>
+            </ul>
+          </li>
+        </ul>
+        <a href="404.html" class="btn btn-gold d-none d-lg-inline-block">Free Consultation</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <div class="page-header-bg">
+      <video class="page-header-video" autoplay muted loop playsinline preload="auto" src="blog.mp4"></video>
+    </div>
+    <div class="container">
+      <div class="page-header-content text-center" data-aos="fade-up">
+        <span class="section-subtitle">Our Blog</span>
+        <h1>Insights & <span class="text-gold">Analysis.</span></h1>
+        <p>Stay informed with the latest investigative techniques, case analyses, and industry insights from our expert team.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOG GRID ===== -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="blog-card">
+            <div class="blog-img"><img src="images/photo-1497366216548-37526070297c-0b9c94.webp" alt="Blog"></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> May 23, 2025</span><span><i class="far fa-folder"></i> Investigations</span></div>
+              <h5>Uncover Infidelity: Signs and Investigative Approaches</h5>
+              <p>Learn about the common indicators of infidelity and how professional investigators can help you find the truth with sensitivity and discretion.</p>
+              <a href="404.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="80">
+          <div class="blog-card">
+            <div class="blog-img"><img src="images/photo-1554224155-6726b3ff858f-0b9c94.webp" alt="Blog"></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> May 18, 2025</span><span><i class="far fa-folder"></i> Corporate</span></div>
+              <h5>Corporate Espionage: Protecting Your Trade Secrets</h5>
+              <p>How to safeguard your business from industrial espionage and what to do if you suspect your data has been compromised by competitors.</p>
+              <a href="404.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="160">
+          <div class="blog-card">
+            <div class="blog-img"><img src="images/photo-1550751827-4bd374c3f58b-0b9c94.webp" alt="Blog"></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> May 10, 2025</span><span><i class="far fa-folder"></i> Technology</span></div>
+              <h5>The Role of Digital Forensics in Modern Investigations</h5>
+              <p>Digital evidence is transforming investigations. Explore the cutting-edge tools and techniques used in modern forensic analysis.</p>
+              <a href="404.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="blog-card">
+            <div class="blog-img"><img src="images/photo-1450101499163-c8848c66ca85-0b9c94.webp" alt="Blog"></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> Apr 28, 2025</span><span><i class="far fa-folder"></i> Surveillance</span></div>
+              <h5>Modern Surveillance Techniques: What You Need to Know</h5>
+              <p>An inside look at how today's private investigators use advanced technology and traditional methods to conduct effective surveillance operations.</p>
+              <a href="404.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="80">
+          <div class="blog-card">
+            <div class="blog-img"><img src="images/photo-1453873531674-2151bcd01707-0b9c94.webp" alt="Blog"></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> Apr 15, 2025</span><span><i class="far fa-folder"></i> Legal</span></div>
+              <h5>How Private Investigators Support Legal Proceedings</h5>
+              <p>From witness location to evidence gathering, discover the critical role private investigators play in supporting law firms and legal teams.</p>
+              <a href="404.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="160">
+          <div class="blog-card">
+            <div class="blog-img"><img src="images/photo-1552664730-d307ca884978-0b9c94.webp" alt="Blog"></div>
+            <div class="blog-body">
+              <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> Apr 2, 2025</span><span><i class="far fa-folder"></i> Security</span></div>
+              <h5>Background Checks: A Guide for Employers and Individuals</h5>
+              <p>Why thorough background investigations matter and what you should expect from a professional background screening service.</p>
+              <a href="404.html" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter-section text-center">
+    <div class="container position-relative z-1">
+      <div class="row justify-content-center">
+        <div class="col-lg-7" data-aos="fade-up">
+          <span class="section-subtitle">Stay Connected</span>
+          <h2 class="section-title" style="font-size:34px;">Subscribe to <span>Our Newsletter.</span></h2>
+          <p style="color:var(--text-muted);font-size:16px;">Get the latest investigative insights, case studies, and industry news delivered to your inbox monthly.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault();alert('Thank you for subscribing!');">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-gold-solid" style="white-space:nowrap;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="cta-box glow-anim" data-aos="fade-up">
+        <span class="section-subtitle">Get In Touch</span>
+        <h3>Ready to Find <span class="text-gold">the Truth?</span></h3>
+        <p>Speak with our team confidentially. No obligation — just expert advice on your situation from experienced professionals.</p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+          <a href="404.html" class="btn btn-gold-solid">Free Consultation</a>
+          <a href="404.html" class="btn btn-outline-light"><i class="fas fa-phone-alt me-2"></i> (+764) 7655 8987</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <img src="logo.webp?v=2" alt="Vestigae">
+            <p>Premium private investigation services built on a foundation of integrity, precision, and absolute discretion since 2008. Trusted by corporations, law firms, and private clients worldwide.</p>
+            <div class="footer-social">
+              <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+              <a href="404.html"><i class="fab fa-twitter"></i></a>
+              <a href="404.html"><i class="fab fa-youtube"></i></a>
+              <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+              <a href="404.html"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="testimonials.html"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+            <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5>Services</h5>
+          <ul class="footer-links">
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Covert Surveillance</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Background Checks</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Digital Forensics</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Legal Support</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Corporate Investigations</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Infidelity Investigations</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5>Contact Info</h5>
+          <ul class="footer-links footer-contact">
+            <li><a href="404.html" style="color:inherit;"><i class="fas fa-phone-alt"></i> (+764) 7655 8987</a></li>
+            <li><a href="404.html" style="color:inherit;"><i class="fas fa-envelope"></i> mail@vestigae.com</a></li>
+            <li><a href="404.html" style="color:inherit;"><i class="fas fa-map-marker-alt"></i> London Eye, London UK</a></li>
+            <li><a href="404.html" style="color:inherit;"><i class="fas fa-clock"></i> Mon–Sun: 24/7 Emergency</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="row align-items-center">
+          <div class="col-lg-6"><p>&copy; 2025 Vestigae. All rights reserved. | Powered by Vestigae</p></div>
+          <div class="col-lg-6">
+            <ul class="footer-bottom-links">
+              <li><a href="404.html">Terms & Conditions</a></li>
+              <li><a href="404.html">Privacy Policy</a></li>
+              <li><a href="404.html">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>

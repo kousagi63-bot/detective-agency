@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Vestigae Detective Agency</title>
+  <meta name="description" content="Get in touch with Vestigae for a confidential consultation. Our team is available 24/7 for urgent inquiries worldwide.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=11">
+</head>
+<body>
+
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-ring"></div>
+    <span style="color:var(--gold);font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:500;">Loading</span>
+  </div>
+
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="logo.webp?v=2" alt="Vestigae">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="create-account.html" aria-label="Sign Up" title="Sign Up"><i class="fas fa-user-plus"></i></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-label="Login"><i class="fas fa-user-lock"></i></a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="fas fa-user me-2"></i>Client Login</a></li>
+              <li><a class="dropdown-item" href="admin-login.html"><i class="fas fa-shield-alt me-2"></i>Admin</a></li>
+            </ul>
+          </li>
+        </ul>
+        <a href="404.html" class="btn btn-gold d-none d-lg-inline-block">Free Consultation</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <div class="page-header-bg">
+      <video class="page-header-video" autoplay muted loop playsinline preload="auto" src="contact.mp4"></video>
+    </div>
+    <div class="container">
+      <div class="page-header-content text-center" data-aos="fade-up">
+        <span class="section-subtitle">Contact Us</span>
+        <h1>Let's Talk. <br><span class="text-gold">Confidentially.</span></h1>
+        <p>Whether you need immediate assistance or simply want to explore your options, our team is ready to listen — with complete discretion and no obligation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT INFO + FORM ===== -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">We're Here to <span>Help.</span></h2>
+          <p>Every conversation is confidential. Share as little or as much as you're comfortable with — we'll guide you through the process from there.</p>
+          <div class="contact-info-grid">
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <h6>Phone (24/7 Emergency)</h6>
+                <a href="tel:+76476558987">(+764) 7655 8987</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h6>Email</h6>
+                <a href="mailto:mail@vestigae.com">mail@vestigae.com</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h6>Head Office</h6>
+                <span>London Eye, London UK</span>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="ci-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h6>Business Hours</h6>
+                <span>Mon–Fri: 8:00–18:00<br>Emergency: 24/7</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 offset-lg-1" data-aos="fade-left">
+          <div class="contact-form-wrap">
+            <h4>Send a Confidential Message</h4>
+            <p class="mb-4" style="font-size:14px;color:var(--text-muted);">All messages are encrypted and handled with strict confidentiality.</p>
+            <form onsubmit="event.preventDefault();alert('Thank you. Your message has been received confidentially. We will respond within 24 hours. If this is urgent, please call our 24/7 hotline.');">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input type="text" class="form-control" placeholder="First Name" required>
+                </div>
+                <div class="col-md-6">
+                  <input type="text" class="form-control" placeholder="Last Name" required>
+                </div>
+                <div class="col-md-6">
+                  <input type="email" class="form-control" placeholder="Email Address" required>
+                </div>
+                <div class="col-md-6">
+                  <input type="tel" class="form-control" placeholder="Phone Number (Optional)">
+                </div>
+                <div class="col-12">
+                  <select class="form-select" required>
+                    <option value="">Select Investigation Type</option>
+                    <option>Background Check</option>
+                    <option>Surveillance</option>
+                    <option>Infidelity</option>
+                    <option>Corporate Fraud</option>
+                    <option>Digital Forensics</option>
+                    <option>Legal Support</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <textarea class="form-control" rows="5" placeholder="Briefly describe your situation (the more detail you provide, the better we can assess your case)" required></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="confidentiality" required>
+                    <label class="form-check-label" for="confidentiality" style="font-size:13px;">I understand that this communication is confidential and I consent to Vestigae processing my information for the purpose of this inquiry.</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-gold-solid">Submit Inquiry <i class="fas fa-arrow-right ms-2"></i></button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OFFICE LOCATIONS ===== -->
+  <section class="section-padding section-bg-dark">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Our Offices</span>
+        <h2 class="section-title">Global <span>Presence.</span></h2>
+        <p class="section-desc mx-auto">With offices in three continents and partner agencies worldwide, we can deploy investigators wherever you need us.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="office-card">
+            <div class="office-img"><img src="images/photo-1513635269975-59663e0ac1ad-0b9c94.webp" alt="London Office"></div>
+            <div class="office-body">
+              <span class="office-region">Headquarters</span>
+              <h4>London, United Kingdom</h4>
+              <p>London Eye, London<br>Phone: (+764) 7655 8987<br>Email: mail@vestigae.com</p>
+              <p style="font-size:13px;color:var(--text-muted);">Our main operations center handling all case intake and coordination across Europe, Africa, and the Middle East.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="office-card">
+            <div class="office-img"><img src="images/photo-1496442226666-8d4d0e62e6e9-0b9c94.webp" alt="New York Office"></div>
+            <div class="office-body">
+              <span class="office-region">North America</span>
+              <h4>New York, United States</h4>
+              <p>300 Madison Avenue, Suite 1200<br>New York, NY 10017<br>Phone: (+1) 212 765 8890</p>
+              <p style="font-size:13px;color:var(--text-muted);">Serving corporate and private clients across the United States and Canada with full investigative capabilities.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="office-card">
+            <div class="office-img"><img src="images/photo-1505628346881-b72b27e84530-0b9c94.webp" alt="Singapore Office"></div>
+            <div class="office-body">
+              <span class="office-region">Asia-Pacific</span>
+              <h4>Singapore</h4>
+              <p>1 Raffles Place, #20-01<br>One Raffles Place Tower 2<br>Phone: (+65) 6234 8890</p>
+              <p style="font-size:13px;color:var(--text-muted);">Our Asia-Pacific hub for cross-border investigations, supply chain due diligence, and regional corporate cases.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAP SECTION ===== -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <span class="section-subtitle">Coverage Area</span>
+          <h2 class="section-title">Where We <span>Operate.</span></h2>
+          <p>Our reach extends across 28 countries through our direct offices and vetted partner network. We have conducted successful investigations in North America, Europe, Asia, the Middle East, and Africa.</p>
+          <div class="coverage-stats">
+            <div class="coverage-item">
+              <span class="cov-num">28</span>
+              <span class="cov-label">Countries</span>
+            </div>
+            <div class="coverage-item">
+              <span class="cov-num">12</span>
+              <span class="cov-label">Languages</span>
+            </div>
+            <div class="coverage-item">
+              <span class="cov-num">150+</span>
+              <span class="cov-label">Partner Agencies</span>
+            </div>
+          </div>
+          <p style="margin-top:20px;">No matter where your case takes us, our team can deploy rapidly and operate effectively within local legal frameworks.</p>
+        </div>
+        <div class="col-lg-6 offset-lg-1" data-aos="fade-left">
+          <div class="map-container">
+            <div class="map-placeholder">
+              <i class="fas fa-globe-americas"></i>
+              <h4>Global Investigation Network</h4>
+              <p>London · New York · Singapore · Dubai · Hong Kong · Sydney · Johannesburg · São Paulo</p>
+              <div class="map-dots">
+                <span class="map-dot" style="top:30%;left:45%;" title="London HQ"></span>
+                <span class="map-dot" style="top:35%;left:22%;" title="New York"></span>
+                <span class="map-dot" style="top:55%;left:72%;" title="Singapore"></span>
+                <span class="map-dot" style="top:45%;left:50%;" title="Dubai"></span>
+                <span class="map-dot" style="top:65%;left:75%;" title="Sydney"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT FAQ ===== -->
+  <section class="section-padding section-bg-dark">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-subtitle">FAQ</span>
+        <h2 class="section-title">Before You <span>Reach Out.</span></h2>
+        <p class="section-desc mx-auto">Answers to the most common questions about contacting us and starting an investigation.</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <div class="accordion" id="contactFaq">
+            <div class="accordion-item">
+              <h4 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#cfaq1">Is my consultation really confidential?</button></h4>
+              <div id="cfaq1" class="accordion-collapse collapse show" data-bs-parent="#contactFaq">
+                <div class="accordion-body">Yes, absolutely. All consultations are protected by strict confidentiality agreements. We do not disclose client identities or case details to any third party without your written consent, except where required by law. Our systems use end-to-end encryption for all communications.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h4 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cfaq2">How quickly can you start working on my case?</button></h4>
+              <div id="cfaq2" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                <div class="accordion-body">For urgent cases, we can deploy field operatives within hours of case acceptance. Standard cases typically begin within 48–72 hours after the consultation and agreement signing. The timeline depends on case complexity, location, and resource availability.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h4 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cfaq3">Do you offer a free initial consultation?</button></h4>
+              <div id="cfaq3" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                <div class="accordion-body">Yes, the initial consultation is completely free and carries no obligation. During this meeting (phone, video, or in-person), we will discuss your situation, assess whether we can help, explain our approach, and provide a clear cost estimate before any work begins.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h4 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cfaq4">Can you help if I'm not in the UK?</button></h4>
+              <div id="cfaq4" class="accordion-collapse collapse" data-bs-parent="#contactFaq">
+                <div class="accordion-body">Of course. We have offices in New York and Singapore, and work with partner agencies in 28 countries. Initial consultations can be conducted via secure video call regardless of your location. We are experienced in navigating cross-jurisdictional investigative challenges.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="cta-box glow-anim" data-aos="fade-up">
+        <span class="section-subtitle">Get In Touch</span>
+        <h3>Ready to Find <span class="text-gold">the Truth?</span></h3>
+        <p>Speak with our team confidentially. No obligation — just expert advice on your situation from experienced professionals.</p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+          <a href="404.html" class="btn btn-gold-solid">Free Consultation</a>
+          <a href="404.html" class="btn btn-outline-light"><i class="fas fa-phone-alt me-2"></i> (+764) 7655 8987</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <img src="logo.webp?v=2" alt="Vestigae">
+            <p>Premium private investigation services built on a foundation of integrity, precision, and absolute discretion since 2008. Trusted by corporations, law firms, and private clients worldwide.</p>
+            <div class="footer-social">
+              <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+              <a href="404.html"><i class="fab fa-twitter"></i></a>
+              <a href="404.html"><i class="fab fa-youtube"></i></a>
+              <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+              <a href="404.html"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="testimonials.html"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+            <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5>Services</h5>
+          <ul class="footer-links">
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Covert Surveillance</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Background Checks</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Digital Forensics</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Legal Support</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Corporate Investigations</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Infidelity Investigations</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5>Contact Info</h5>
+          <ul class="footer-links footer-contact">
+            <li><a href="404.html" style="color:inherit;"><i class="fas fa-phone-alt"></i> (+764) 7655 8987</a></li>
+            <li><a href="404.html" style="color:inherit;"><i class="fas fa-envelope"></i> mail@vestigae.com</a></li>
+            <li><a href="404.html" style="color:inherit;"><i class="fas fa-map-marker-alt"></i> London Eye, London UK</a></li>
+            <li><a href="404.html" style="color:inherit;"><i class="fas fa-clock"></i> Mon–Sun: 24/7 Emergency</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="row align-items-center">
+          <div class="col-lg-6"><p>&copy; 2025 Vestigae. All rights reserved. | Powered by Vestigae</p></div>
+          <div class="col-lg-6">
+            <ul class="footer-bottom-links">
+              <li><a href="404.html">Terms & Conditions</a></li>
+              <li><a href="404.html">Privacy Policy</a></li>
+              <li><a href="404.html">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>

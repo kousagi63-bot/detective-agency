@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — Vestigae</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <style>
+    .sidebar-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:999; }
+    @media (max-width:991.98px) { .sidebar-overlay.active { display:block; } }
+  </style>
+</head>
+<body class="dashboard-body">
+
+  <div class="dashboard-wrapper">
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="sidebar-header">
+        <img src="logo.webp?v=2" alt="Vestigae">
+        <h6>Admin Panel</h6>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-section">Main</div>
+        <a href="admin-dashboard.html" class="active"><i class="fas fa-th-large"></i> Overview</a>
+        <a href="all-cases.html"><i class="fas fa-folder-open"></i> All Cases</a>
+        <a href="manage-users.html"><i class="fas fa-users-cog"></i> Manage Users</a>
+        <a href="reports.html"><i class="fas fa-flag"></i> Reports</a>
+
+        <div class="nav-section">Analytics</div>
+        <a href="case-analytics.html"><i class="fas fa-chart-line"></i> Case Analytics</a>
+        <a href="admin-invoices.html"><i class="fas fa-file-invoice"></i> Invoices</a>
+        <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+
+        <a href="admin-login.html" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </nav>
+    </aside>
+
+    <!-- ===== MAIN ===== -->
+    <main class="dashboard-main">
+
+      <!-- Topbar -->
+      <div class="dashboard-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button class="sidebar-toggle" id="sidebarToggle" onclick="toggleSidebar()" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+            <i class="fas fa-xmark"></i>
+          </button>
+          <h3>Welcome back, <span>Admin</span></h3>
+        </div>
+        <div class="topbar-right">
+          <a href="404.html" class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge-dot"></span>
+          </a>
+          <div class="admin-avatar">
+            <img src="images/photo-1560250097-0b93528c311a-d942a3.webp" alt="Admin">
+            <div class="avatar-info">
+              <h6>James Whitfield</h6>
+              <span>Director</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stat Cards -->
+      <div class="row g-4 mb-4">
+        <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h6>Total Cases</h6>
+              <div class="dash-icon"><i class="fas fa-folder-open"></i></div>
+            </div>
+            <div class="dash-stat-number counter" data-target="3850">0</div>
+            <div class="dash-stat-change up"><i class="fas fa-arrow-up"></i> 12.5% from last month</div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="50">
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h6>Active Cases</h6>
+              <div class="dash-icon"><i class="fas fa-spinner"></i></div>
+            </div>
+            <div class="dash-stat-number counter" data-target="47">0</div>
+            <div class="dash-stat-change down"><i class="fas fa-arrow-down"></i> 3 from last week</div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h6>Team Members</h6>
+              <div class="dash-icon"><i class="fas fa-users"></i></div>
+            </div>
+            <div class="dash-stat-number counter" data-target="32">0</div>
+            <div class="dash-stat-change up"><i class="fas fa-arrow-up"></i> 2 new this quarter</div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="150">
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h6>This Month Revenue</h6>
+              <div class="dash-icon"><i class="fas fa-dollar-sign"></i></div>
+            </div>
+            <div class="dash-stat-number" style="font-size:32px;">$128,400</div>
+            <div class="dash-stat-change up"><i class="fas fa-arrow-up"></i> 8.3% increase</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Welcome Card -->
+      <div class="welcome-card mb-4" data-aos="fade-up">
+        <div>
+          <h4>Admin Dashboard</h4>
+          <p>Manage cases, review user activity, and monitor agency performance from one central hub.</p>
+        </div>
+        <div class="welcome-icon"><i class="fas fa-shield-alt"></i></div>
+      </div>
+
+      <!-- Recent Cases Table + Activity -->
+      <div class="row g-4">
+        <div class="col-lg-8" data-aos="fade-up">
+          <div class="dash-table-wrap">
+            <div class="table-header">
+              <h5>Recent Cases</h5>
+              <a href="404.html">View All <i class="fas fa-arrow-right ms-1"></i></a>
+            </div>
+            <table class="dash-table">
+              <thead>
+                <tr><th>Case ID</th><th>Client</th><th>Type</th><th>Status</th><th>Assigned To</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>#V-3842</td><td>Michael Torres</td><td>Corporate Fraud</td><td><span class="status-badge in-progress">In Progress</span></td><td>Sarah Chen</td></tr>
+                <tr><td>#V-3841</td><td>Amanda Foster</td><td>Infidelity</td><td><span class="status-badge closed">Closed</span></td><td>Daniel Foster</td></tr>
+                <tr><td>#V-3840</td><td>NexGen Tech</td><td>IP Theft</td><td><span class="status-badge open">Open</span></td><td>Elena Novak</td></tr>
+                <tr><td>#V-3839</td><td>Robert Chen</td><td>Due Diligence</td><td><span class="status-badge urgent">Urgent</span></td><td>Priya Sharma</td></tr>
+                <tr><td>#V-3838</td><td>Kim & Lee LLP</td><td>Legal Support</td><td><span class="status-badge in-progress">In Progress</span></td><td>Thomas Asante</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="col-lg-4" data-aos="fade-up">
+          <div class="dash-card" style="height:100%;">
+            <div class="dash-card-header">
+              <h6>Recent Activity</h6>
+            </div>
+            <div class="activity-item">
+              <div class="act-dot gold"></div>
+              <div class="act-content">
+                <p><strong>Sarah Chen</strong> updated case #V-3842</p>
+                <span>12 minutes ago</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="act-dot green"></div>
+              <div class="act-content">
+                <p><strong>Daniel Foster</strong> closed case #V-3841</p>
+                <span>1 hour ago</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="act-dot blue"></div>
+              <div class="act-content">
+                <p>New user <strong>Amanda Foster</strong> registered</p>
+                <span>3 hours ago</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="act-dot red"></div>
+              <div class="act-content">
+                <p>Case #V-3839 marked as <strong>urgent</strong></p>
+                <span>5 hours ago</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="act-dot gold"></div>
+              <div class="act-content">
+                <p><strong>Elena Novak</strong> submitted digital forensics report</p>
+                <span>1 day ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>

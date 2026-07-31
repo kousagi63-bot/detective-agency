@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — Vestigae</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <style>
+    .login-section { min-height:100vh; display:flex; align-items:center; justify-content:center; background:var(--primary-dark); padding:100px 20px 60px; }
+    .login-box { background:var(--card-dark); border:1px solid var(--gold-border); padding:50px; width:100%; max-width:480px; box-shadow:var(--shadow-lg); }
+    .login-box .login-logo { text-align:center; margin-bottom:30px; }
+    .login-box .login-logo img { height:40px; filter:brightness(0.8); }
+    .login-box .login-logo h4 { font-size:20px; margin-top:15px; }
+    .login-box .login-logo span { font-size:13px; color:var(--text-muted); }
+    .login-box .form-control { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:0; padding:14px 18px; color:var(--white); font-size:15px; }
+    .login-box .form-control:focus { background:rgba(255,255,255,0.05); border-color:var(--gold); box-shadow:none; color:var(--white); }
+    .login-box .form-control::placeholder { color:var(--text-muted); }
+    .login-box .input-group-text { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:0; color:var(--text-muted); }
+    .login-box .btn-login { width:100%; padding:14px; font-weight:700; letter-spacing:2px; }
+    .login-box .form-check-label { color:var(--text-muted); font-size:14px; }
+    .login-divider { display:flex; align-items:center; gap:15px; margin:25px 0; color:var(--text-muted); font-size:13px; }
+    .login-divider::before, .login-divider::after { content:''; flex:1; height:1px; background:rgba(255,255,255,0.06); }
+    .login-box .back-link { text-align:center; margin-top:20px; font-size:14px; color:var(--text-muted); }
+    .login-box .back-link a { color:var(--gold); }
+    .masked-pass { -webkit-text-security:disc; text-security:disc; }
+    .login-badge { display:inline-block; background:rgba(201,168,76,0.12); color:var(--gold); font-size:11px; text-transform:uppercase; letter-spacing:2px; padding:4px 12px; margin-bottom:10px; }
+    @media (max-width:575px) { .login-box { padding:30px 25px; } }
+  </style>
+</head>
+<body>
+  <div class="login-section">
+    <div class="login-box" data-aos="fade-up">
+      <div class="login-logo">
+        <div class="login-badge">Client Portal</div>
+        <img src="logo.webp?v=2" alt="Vestigae">
+        <h4>Create Account</h4>
+        <span>Join our client portal to track your case</span>
+      </div>
+      <form onsubmit="event.preventDefault();window.location.href='404.html';">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-user"></i></span>
+              <input type="text" class="form-control" placeholder="First Name" required>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="input-group">
+              <span class="input-group-text"><i class="fas fa-user"></i></span>
+              <input type="text" class="form-control" placeholder="Last Name" required>
+            </div>
+          </div>
+        </div>
+        <div class="mt-3 mb-3">
+          <div class="input-group">
+            <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+            <input type="email" class="form-control" placeholder="Email Address" required>
+          </div>
+        </div>
+        <div class="mb-3">
+          <div class="input-group">
+            <span class="input-group-text"><i class="fas fa-phone"></i></span>
+            <input type="tel" class="form-control" placeholder="Phone Number">
+          </div>
+        </div>
+        <div class="mb-3">
+          <div class="input-group">
+            <input type="text" class="form-control masked-pass" id="regPass" placeholder="Password" required>
+            <button type="button" class="input-group-text" id="regPassEye" onclick="togglePass('regPass')" aria-label="Toggle password visibility"><i class="fas fa-eye-slash"></i></button>
+          </div>
+        </div>
+        <div class="mb-4">
+          <div class="input-group">
+            <input type="text" class="form-control masked-pass" id="regPass2" placeholder="Confirm Password" required>
+            <button type="button" class="input-group-text" id="regPass2Eye" onclick="togglePass('regPass2')" aria-label="Toggle password visibility"><i class="fas fa-eye-slash"></i></button>
+          </div>
+        </div>
+        <div class="form-check mb-4">
+          <input class="form-check-input" type="checkbox" id="terms" required>
+          <label class="form-check-label" for="terms">I agree to the Terms of Service and Privacy Policy</label>
+        </div>
+        <button type="submit" class="btn btn-gold-solid btn-login">Create Account <i class="fas fa-arrow-right ms-2"></i></button>
+      </form>
+      <div class="login-divider">or</div>
+      <div class="back-link">
+        <a href="login.html"><i class="fas fa-sign-in-alt me-1"></i> Already have an account? Sign In</a>
+        <span style="display:block;margin-top:8px;"><a href="index.html"><i class="fas fa-arrow-left me-1"></i> Back to Home</a></span>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init({duration:700,easing:'ease-out-cubic',once:true,offset:80});</script>
+  <script>
+    function togglePass(id) {
+      var input = document.getElementById(id);
+      var icon = document.getElementById(id + 'Eye').querySelector('i');
+      if (input.classList.contains('masked-pass')) {
+        input.classList.remove('masked-pass');
+        icon.classList.remove('fa-eye-slash');
+        icon.classList.add('fa-eye');
+      } else {
+        input.classList.add('masked-pass');
+        icon.classList.remove('fa-eye');
+        icon.classList.add('fa-eye-slash');
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case History — Vestigae</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <style>
+    .sidebar-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:999; }
+    @media (max-width:991.98px) { .sidebar-overlay.active { display:block; } }
+    .timeline-item { position:relative; padding-left:60px; padding-bottom:35px; border-left:2px solid var(--gold-border); }
+    .timeline-item:last-child { border-left-color:transparent; padding-bottom:0; }
+    .timeline-dot { position:absolute; left:-9px; top:0; width:16px; height:16px; border-radius:50%; background:var(--gold); border:3px solid var(--primary-dark); }
+    .timeline-content { background:var(--card-dark); border-radius:12px; padding:22px 28px; border:1px solid rgba(255,255,255,0.04); }
+    .timeline-content h6 { font-size:16px; margin-bottom:4px; }
+    .timeline-content .case-meta { font-size:13px; color:var(--text-muted); margin-bottom:8px; }
+    .timeline-content p { font-size:14px; color:var(--text-light); margin-bottom:12px; }
+  </style>
+</head>
+<body class="dashboard-body">
+
+  <div class="dashboard-wrapper">
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="sidebar-header">
+        <img src="logo.webp?v=2" alt="Vestigae">
+        <h6>Client Portal</h6>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-section">Dashboard</div>
+        <a href="dashboard.html"><i class="fas fa-th-large"></i> Overview</a>
+        <a href="my-cases.html"><i class="fas fa-folder"></i> My Cases</a>
+        <a href="case-history.html" class="active"><i class="fas fa-history"></i> Case History</a>
+
+        <div class="nav-section">Communication</div>
+        <a href="messages.html"><i class="fas fa-envelope"></i> Messages</a>
+        <a href="notifications.html"><i class="fas fa-bell"></i> Notifications</a>
+
+        <div class="nav-section">Account</div>
+        <a href="profile-settings.html"><i class="fas fa-user-cog"></i> Profile Settings</a>
+        <a href="user-invoices.html"><i class="fas fa-file-invoice"></i> Invoices</a>
+        <a href="support.html"><i class="fas fa-headset"></i> Support</a>
+
+        <a href="login.html" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </nav>
+    </aside>
+
+    <!-- ===== MAIN ===== -->
+    <main class="dashboard-main">
+
+      <!-- Topbar -->
+      <div class="dashboard-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button class="sidebar-toggle" id="sidebarToggle" onclick="toggleSidebar()" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+            <i class="fas fa-xmark"></i>
+          </button>
+          <h3><span>Case History</span></h3>
+        </div>
+        <div class="topbar-right">
+          <a href="404.html" class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge-dot"></span>
+          </a>
+          <div class="admin-avatar">
+            <img src="images/photo-1507003211169-0a1dd7228f2d-d942a3.webp" alt="User">
+            <div class="avatar-info">
+              <h6>Michael Torres</h6>
+              <span>Client</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h6>#V-3821 — Background Check</h6>
+          <div class="case-meta">Closed Jun 15, 2025</div>
+          <p>Comprehensive background investigation completed. All records verified, no discrepancies found. Final report submitted to client.</p>
+          <button class="btn btn-outline-light btn-sm" onclick="window.location.href='404.html';">View Details</button>
+        </div>
+      </div>
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="50">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h6>#V-3795 — Due Diligence</h6>
+          <div class="case-meta">Closed May 30, 2025</div>
+          <p>Full due diligence assessment for potential business partnership. Financial records, ownership structure, and legal standing reviewed.</p>
+          <button class="btn btn-outline-light btn-sm" onclick="window.location.href='404.html';">View Details</button>
+        </div>
+      </div>
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h6>#V-3760 — Asset Search</h6>
+          <div class="case-meta">Closed Apr 12, 2025</div>
+          <p>Identified and traced assets across multiple jurisdictions. Full asset report with property valuations and ownership documentation delivered.</p>
+          <button class="btn btn-outline-light btn-sm" onclick="window.location.href='404.html';">View Details</button>
+        </div>
+      </div>
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="150">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h6>#V-3712 — Surveillance</h6>
+          <div class="case-meta">Closed Feb 28, 2025</div>
+          <p>Two-week surveillance operation completed. Detailed activity logs, photographic evidence, and comprehensive report provided to client.</p>
+          <button class="btn btn-outline-light btn-sm" onclick="window.location.href='404.html';">View Details</button>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>

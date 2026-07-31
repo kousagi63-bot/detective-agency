@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Users — Vestigae</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <style>
+    .sidebar-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:999; }
+    @media (max-width:991.98px) { .sidebar-overlay.active { display:block; } }
+  </style>
+</head>
+<body class="dashboard-body">
+
+  <div class="dashboard-wrapper">
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="sidebar-header">
+        <img src="logo.webp?v=2" alt="Vestigae">
+        <h6>Admin Panel</h6>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-section">Main</div>
+        <a href="admin-dashboard.html"><i class="fas fa-th-large"></i> Overview</a>
+        <a href="all-cases.html"><i class="fas fa-folder-open"></i> All Cases</a>
+        <a href="manage-users.html" class="active"><i class="fas fa-users-cog"></i> Manage Users</a>
+        <a href="reports.html"><i class="fas fa-flag"></i> Reports</a>
+
+        <div class="nav-section">Analytics</div>
+        <a href="case-analytics.html"><i class="fas fa-chart-line"></i> Case Analytics</a>
+        <a href="admin-invoices.html"><i class="fas fa-file-invoice"></i> Invoices</a>
+        <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+
+        <a href="admin-login.html" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </nav>
+    </aside>
+
+    <main class="dashboard-main">
+
+      <div class="dashboard-topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button class="sidebar-toggle" id="sidebarToggle" onclick="toggleSidebar()" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+            <i class="fas fa-xmark"></i>
+          </button>
+          <h3>Manage <span>Users</span></h3>
+        </div>
+        <div class="topbar-right">
+          <a href="404.html" class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge-dot"></span>
+          </a>
+          <div class="admin-avatar">
+            <img src="images/photo-1560250097-0b93528c311a-d942a3.webp" alt="Admin">
+            <div class="avatar-info">
+              <h6>James Whitfield</h6>
+              <span>Director</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-table-wrap">
+        <div class="table-header">
+          <h5>All Users</h5>
+          <button class="btn btn-sm" style="background:#c9a84c;color:#12121c;font-weight:600;" onclick="window.location.href='404.html';"><i class="fas fa-plus me-1"></i> Add User</button>
+        </div>
+        <table class="dash-table">
+          <thead>
+            <tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Joined Date</th><th>Actions</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>James Whitfield</td><td>jwhitfield@vestigae.com</td><td><span class="status-badge in-progress">Admin</span></td>
+              <td><span class="status-badge closed">Active</span></td><td>2023-01-15</td>
+              <td><a href="#" style="color:#c9a84c;"><i class="fas fa-edit"></i></a></td>
+            </tr>
+            <tr>
+              <td>Sarah Chen</td><td>schen@vestigae.com</td><td><span class="status-badge in-progress">Investigator</span></td>
+              <td><span class="status-badge closed">Active</span></td><td>2023-03-22</td>
+              <td><a href="#" style="color:#c9a84c;"><i class="fas fa-edit"></i></a></td>
+            </tr>
+            <tr>
+              <td>Elena Novak</td><td>enovak@vestigae.com</td><td><span class="status-badge in-progress">Investigator</span></td>
+              <td><span class="status-badge closed">Active</span></td><td>2023-06-10</td>
+              <td><a href="#" style="color:#c9a84c;"><i class="fas fa-edit"></i></a></td>
+            </tr>
+            <tr>
+              <td>Priya Sharma</td><td>psharma@vestigae.com</td><td><span class="status-badge in-progress">Investigator</span></td>
+              <td><span class="status-badge closed">Active</span></td><td>2023-09-05</td>
+              <td><a href="#" style="color:#c9a84c;"><i class="fas fa-edit"></i></a></td>
+            </tr>
+            <tr>
+              <td>Thomas Asante</td><td>tasante@vestigae.com</td><td><span class="status-badge in-progress">Investigator</span></td>
+              <td><span class="status-badge open">Suspended</span></td><td>2024-02-18</td>
+              <td><a href="#" style="color:#c9a84c;"><i class="fas fa-edit"></i></a></td>
+            </tr>
+            <tr>
+              <td>Michael Torres</td><td>mtorres@email.com</td><td><span class="status-badge open">Client</span></td>
+              <td><span class="status-badge closed">Active</span></td><td>2025-07-28</td>
+              <td><a href="#" style="color:#c9a84c;"><i class="fas fa-edit"></i></a></td>
+            </tr>
+            <tr>
+              <td>Amanda Foster</td><td>afoster@email.com</td><td><span class="status-badge open">Client</span></td>
+              <td><span class="status-badge closed">Active</span></td><td>2025-07-15</td>
+              <td><a href="#" style="color:#c9a84c;"><i class="fas fa-edit"></i></a></td>
+            </tr>
+            <tr>
+              <td>Daniel Foster</td><td>dfoster@vestigae.com</td><td><span class="status-badge in-progress">Investigator</span></td>
+              <td><span class="status-badge closed">Active</span></td><td>2023-11-12</td>
+              <td><a href="#" style="color:#c9a84c;"><i class="fas fa-edit"></i></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>
