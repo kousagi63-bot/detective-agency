@@ -4,19 +4,12 @@
   // ======== PAGE LOADER ========
   var loader = document.getElementById('pageLoader');
   if (loader) {
-    window.addEventListener('load', function () {
+    setTimeout(function () {
       loader.classList.add('loaded');
       setTimeout(function () {
         loader.style.display = 'none';
-      }, 700);
-    });
-    // Fallback: hide loader after 5s
-    setTimeout(function () {
-      if (loader && !loader.classList.contains('loaded')) {
-        loader.classList.add('loaded');
-        setTimeout(function () { loader.style.display = 'none'; }, 700);
-      }
-    }, 5000);
+      }, 600);
+    }, 1200);
   }
 
   var isGSAP = typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined';
@@ -473,17 +466,17 @@
     });
 
     // ---- PARALLAX IMAGES ----
-    function doParallax(sel, amt) {
+    function doParallax(sel, amt, start) {
       document.querySelectorAll(sel).forEach(function (img) {
         gsap.to(img, {
           y: amt + '%', ease: 'none',
-          scrollTrigger: { trigger: img.closest('[class*="img"]') || img.parentElement, start: 'top bottom', end: 'bottom top', scrub: true },
+          scrollTrigger: { trigger: img.closest('[class*="img"]') || img.parentElement, start: start || 'top bottom', end: 'bottom top', scrub: true },
         });
       });
     }
     doParallax('.about-img-wrapper img, .about-img-wrap img', 8);
     doParallax('.faq-img img', 10);
-    doParallax('.page-header-bg', 15);
+    doParallax('.page-header-bg', 15, 'top top');
 
     ScrollTrigger.refresh();
   }
